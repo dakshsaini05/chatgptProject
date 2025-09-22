@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>ChatGPT</title>
+</head>
+<body>
+    <div class="h-screen flex">
+        <div class="h-full w-[17vw] bg-[#181818] px-1 pt-3 flex flex-col justify-between">
+            <!-- upper section -->
+            <div> 
+                <div class="flex items-center justify-between pr-2 mb-8">
+                    <img src="./src/logo2.png" class="h-7 h-7">
+                    <i class="fa-solid fa-bars text-xl text-white"></i>
+                </div>
+
+
+
+                <div class="text-white text-sm flex flex-col gap-3 pl-3 mb-7">
+                    <div class="flex gap-3 items-center hover:bg-[#2F2F2F] h-[4vh] rounded-md">
+                        <i class="fa-solid fa-file-pen text-md"></i>
+                        <span>New Chat</span>
+                    </div>
+                    <div class="flex gap-3 items-center hover:bg-[#2F2F2F] h-[4vh] rounded-md">
+                        <i class="fa-solid fa-magnifying-glass text-md"></i>
+                        <span>Search chats</span>
+                    </div>
+                    <div class="flex gap-3 items-center hover:bg-[#2F2F2F] h-[4vh] rounded-md">
+                        <i class="fa-solid fa-images text-md"></i>
+                        <span>Library</span>
+                    </div>
+                </div>
+
+
+
+                <div class="text-white text-sm flex flex-col gap-3 pl-3 mb-7">
+                    <div class="flex gap-3 items-center hover:bg-[#2F2F2F] h-[4vh] rounded-md">
+                        <i class="fa-solid fa-circle-play text-lg"></i>
+                        <span>Sora</span>
+                    </div>
+                    <div class="flex gap-3 items-center hover:bg-[#2F2F2F] h-[4vh] rounded-md">
+                        <i class="fa-solid fa-border-all text-lg"></i>
+                        <span>GPTs</span>
+                    </div>
+                </div>
+
+
+
+                <div class="text-white text-sm flex flex-col gap-3 pl-3 mb-7">
+                    <div class="flex gap-3 items-center hover:bg-[#2F2F2F] h-[4vh] rounded-md">
+                        <i class="fa-solid fa-folder-plus"></i>
+                        <span>New Project</span>
+                    </div>
+                    <div class="flex gap-3 items-center hover:bg-[#2F2F2F] h-[4vh] rounded-md">
+                        <i class="fa-solid fa-folder-closed"></i>
+                        <span>Study Log</span>
+                    </div>
+                </div>
+                 
+                <div>
+                    <p class="flex items-center hover:bg-[#2F2F2F] pl-3 w-[15vw] h-[4vh] text-[#AFAFAF]">Chats</p>
+                    <ul class="pl-3 text-white">
+                        <li class="hover:bg-[#2F2F2F] rounded-md p-1">JavaScript</li>
+                        <li class="hover:bg-[#2F2F2F] rounded-md p-1">Java</li>
+                        <li class="hover:bg-[#2F2F2F] rounded-md p-1">Sql</li>
+                        <li class="hover:bg-[#2F2F2F] rounded-md p-1">tailwind</li>
+                        <li class="hover:bg-[#2F2F2F] rounded-md p-1">Springboot</li>
+                    </ul>
+                </div>
+            </div>
+
+
+            <!-- lower section -->
+            <div class="flex items-center gap-3 text-white border-t-1 border-[#232323] h-[6vh]">
+                <div class="text-xs h-7 w-7 rounded-full flex items-center justify-center bg-[#0169cc]">DS</div>
+                <div>
+                    <p class="text-sm">Daksh Saini</p>
+                    <p class="text-xs">Free</p>
+                </div>
+            </div>
+        </div>
+
+
+
+        <div class="h-full w-[83vw] bg-[#212121]">
+            <div class="text-white h-[7vh] flex justify-between items-center p-3">
+                <div class="text-lg">ChatGPT</div>
+                <div class="bg-indigo-700 flex items-center justify-center rounded-full h-[5vh] w-[10vw]">Upgrade to Go</div>
+                <i class="fa-regular fa-comment"></i>
+            </div>
+
+
+            <div class="w-full h-[93vh] flex flex-col gap-5 items-center justify-center text-white">
+                <div class="text-3xl">What can I help with?</div>
+                <div class="w-[60%] h-[7vh] flex items-center justify-between bg-[#303030] rounded-full p-2">
+                    <i class="fa-solid fa-plus bg-[#303030] font-light"></i>
+                    <input type="text" placeholder="Ask anything" class="w-[85%] h-[7vh] bg-[#303030] outline-none">
+                    <i class="fa-solid fa-microphone text-lg"></i>
+                    <i class="fa-solid fa-record-vinyl text-lg"></i>
+                </div> 
+            </div>
+        </div>
+    </div>
+</body>
+</html>
